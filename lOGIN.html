@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Smart Home Login</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="login.css" />
+  </head>
+  <body class="space-body">
+    <header class="top-nav">
+      <div class="logo">RiverGuard AI<span> </span></div>
+    </header>
+    <div class="hero">
+      <div class="hero-text">
+        <span class="badge-top">RiverGuard AI</span>
+        <h1>
+          RiverGuard AI<span
+            >: Iot and Ai based Smart River Monitoring System</span
+          >
+        </h1>
+        <p>
+          RiverGuard AI is an intelligent AI and IoT based system designed to
+          monitor river pollution in real time, detect garbage dumping
+          activities, and alert authorities instantly. The system helps reduce
+          pollution, protect aquatic ecosystems, and promote cleaner and smarter
+          cities.
+        </p>
+        <button class="primary-btn">Learn More</button>
+        <div class="stats-row">
+          <div class="stat">
+            <span class="stat-number">3</span>
+            <span class="stat-label">Sensors</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number">95.2%</span>
+            <span class="stat-label">Accuracy</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number stat-green">Real‑time</span>
+            <span class="stat-label">Detection</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="login-card">
+        <div class="login-header">
+          <h2>Login</h2>
+          <button class="close-btn">×</button>
+        </div>
+
+        <form class="login-form" id="login-form">
+          <label>
+            Email
+            <input
+              type="email"
+              id="login-email"
+              placeholder="Enter email"
+              required
+            />
+          </label>
+          <label>
+            Password
+            <input
+              type="password"
+              id="login-password"
+              placeholder="Enter password"
+              required
+            />
+          </label>
+          <button type="submit" class="btn-login">Login</button>
+        </form>
+
+        <div class="login-footer">
+          <a href="#" class="footer-link">Forgot password?</a>
+          <p class="login-footer-text">
+            Don’t have an account?
+            <a href="signup.html" class="footer-link">Signup</a>
+          </p>
+        </div>
+      </div>
+    </div>
+    <script src="auth.js"></script>
+  </body>
+</html>

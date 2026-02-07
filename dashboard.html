@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  </head>
+
+  <body>
+    <nav class="navbar">
+      <div class="logo">RiverGuard AI</div>
+      <ul class="nav-links">
+        <li><a href="about.html">About</a></li>
+        <li class="active"><a href="#">Dashboard</a></li>
+
+        <li><a href="chatbot.html">Chatbot</a></li>
+        <li><a href="history.html">History</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="future.html">Future Directions</a></li>
+        <li><a href="team.html">Team</a></li>
+      </ul>
+    </nav>
+
+    <section class="dashboard">
+      <h1>Dashboard</h1>
+
+      <div class="cards">
+        <div class="card">
+          <h3>System Status</h3>
+          <p id="systemStatus" class="status active">Online</p>
+        </div>
+
+        <div class="card">
+          <h3>Garbage Level</h3>
+          <p id="garbageLevel">40%</p>
+        </div>
+
+        <div class="card">
+          <h3>Dumping Activity</h3>
+          <p id="dumpingStatus">No Activity</p>
+        </div>
+
+        <div class="card">
+          <h3>Camera Status</h3>
+          <p id="cameraStatus" class="status active">Active</p>
+        </div>
+
+        <div class="card">
+          <h3>Alerts</h3>
+          <p id="alertText">No alerts</p>
+        </div>
+
+        <div class="card">
+          <h3>Digital Penalties Issued</h3>
+          <p id="penaltyCount">0</p>
+        </div>
+
+        <div class="card">
+          <h3>Cleaning Team</h3>
+          <p id="cleaningStatus">Idle</p>
+        </div>
+
+        <div class="card">
+          <h3>Last Detection</h3>
+          <p id="lastDetection">None</p>
+        </div>
+        <div class="card">
+          <h3>Sensor Location</h3>
+          <p>Yamuna Bank Sector 5</p>
+        </div>
+
+        <div class="card">
+          <h3>Weather</h3>
+          <p id="weather">28°C | Clear</p>
+        </div>
+
+        <div class="card">
+          <h3>Pollution Index</h3>
+          <p id="pollutionIndex">Moderate</p>
+        </div>
+
+        <div class="card">
+          <h3>High Risk Area</h3>
+          <p style="color: #ff4c4c">Yamuna Bank Sector 5</p>
+        </div>
+      </div>
+
+      <div class="controls">
+        <button onclick="simulateDetection()">Simulate Detection</button>
+        <button onclick="issuePenalty()">Issue Penalty</button>
+        <button onclick="notifyCleaning()">Notify Cleaning Team</button>
+      </div>
+      <section class="camera-section">
+        <h2>Live Monitoring Camera</h2>
+
+        <div class="camera-box">
+          <img
+            src="about.jpeg"
+            alt="Live Feed"
+            style="
+              width: 100%;
+              height: 100%;
+              object-fit: cover;
+              border-radius: 15px;
+            "
+          />
+        </div>
+      </section>
+
+      <section class="graphs">
+        <h2>Monitoring Analytics</h2>
+        <div class="graph-container">
+          <canvas id="detectionGraph"></canvas>
+          <canvas id="penaltyGraph"></canvas>
+        </div>
+      </section>
+    </section>
+
+    <script src="dashboard.js"></script>
+  </body>
+</html>

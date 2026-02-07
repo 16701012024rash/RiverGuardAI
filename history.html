@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>RiverGuard AI History</title>
+    <link rel="stylesheet" href="history.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  </head>
+
+  <body>
+    <nav class="navbar">
+      <div class="logo">RiverGuard AI</div>
+      <ul class="nav-links">
+        <li><a href="about.html">About</a></li>
+        <li><a href="dashboard.html">Dashboard</a></li>
+
+        <li><a href="chatbot.html">Chatbot</a></li>
+        <li class="active"><a href="#">History</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="future.html">Future Directions</a></li>
+        <li><a href="team.html">Team</a></li>
+      </ul>
+    </nav>
+
+    <section class="history">
+      <!-- Header -->
+      <section class="history-header">
+        <h1>Monitoring History</h1>
+        <p class="subtitle">Detection, alerts, and penalty records</p>
+      </section>
+
+      <!-- Stats -->
+      <section class="stats-row">
+        <div class="stat-card">
+          <h3>Total Detections</h3>
+          <p id="totalDetections">18</p>
+        </div>
+
+        <div class="stat-card">
+          <h3>Penalties Issued</h3>
+          <p id="totalPenalties">7</p>
+        </div>
+
+        <div class="stat-card">
+          <h3>Alerts Today</h3>
+          <p id="alertsToday">3</p>
+        </div>
+
+        <div class="stat-card">
+          <h3>Cleaning Actions</h3>
+          <p id="cleaningActions">5</p>
+        </div>
+      </section>
+
+      <!-- Graphs -->
+      <div class="graphs-card">
+        <h2>Detection Analytics</h2>
+        <div class="graphs">
+          <canvas id="detectionGraph"></canvas>
+          <canvas id="penaltyGraph"></canvas>
+        </div>
+      </div>
+
+      <!-- Table -->
+      <div class="history-table">
+        <h2>Recent Events</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Time</th>
+              <th>Event</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody id="historyData"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <script src="history.js"></script>
+  </body>
+</html>
